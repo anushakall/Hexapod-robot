@@ -1,0 +1,37 @@
+Bed 220 x 220 mm, units mm
+
+Plate_01_Chassis: 1 parts, max height 5.0
+   1 x C01_Upper_Chassis
+Plate_02_Chassis: 1 parts, max height 39.8
+   1 x C02_Lower_Chassis
+Plate_03_Chassis: 2 parts, max height 37.6
+   1 x C03_Front_Body_Cover
+   1 x C04_Rear_Body_Cover
+Plate_04_Electronics: 4 parts, max height 46.5
+   1 x E01_Original_Chassis_Adapter_Deck
+   1 x E04_Front_RGB_Thermal_ToF_Bracket
+   1 x E05_Underbody_Battery_Anchor
+   1 x E08_Universal_PCB_Strapping_Plate
+Plate_05_Electronics: 6 parts, max height 40.0
+   1 x E03_Ventilated_Removable_Cover
+   1 x E06_Battery_Protective_Sled
+   4 x E07_Universal_Sensor_Adapter_Tab
+Plate_06_Electronics: 1 parts, max height 4.0
+   1 x E02_Pi5_LTE_Upper_Deck
+Plate_07_Leg_Links: 18 parts, max height 7.0
+   6 x L04_Coxa_Upper_Connector
+   6 x L05_Femur_Outer_Link
+   6 x L06_Femur_Inner_Link
+Plate_08_Servo_Caps: 24 parts, max height 17.6
+   6 x L03_Coxa_Servo_Cap
+   6 x L08_Femur_Servo_Cap
+   6 x L09_Tibia_Servo_Cap
+   6 x L12_TR2_Bottom_Plate
+Plate_09_Coxa_Mounts: 12 parts, max height 26.5
+   6 x L01_Coxa_Upper_Mount
+   6 x L02_Coxa_Lower_Mount
+Plate_10_Tibia_and_Connectors: 12 parts, max height 87.4
+   6 x L07_Femur_Central_Connector
+   6 x L10_Tibia_Lower_Leg
+Plate_11_TPU_Feet: 6 parts, max height 25.2
+   6 x L11_Tibia_Foot_Pad
